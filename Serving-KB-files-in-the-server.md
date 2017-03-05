@@ -13,5 +13,6 @@ version: the version of the Knowledge Base;
 lang: the lang of the file in the knowledgebase (if there is one []);
 file: the kb file.
 
-e.g. english DBpedia 2015-10
+e.g. english DBpedia 2015-10:
+
 myserver.org/example/dbpedia/2015-10/en/file
