@@ -15,7 +15,7 @@ whereas:
 
 - lang: the lang of the file in the knowledgebase (if there is one []);
 
-file: the kb file.
+- file: the kb file.
 
 e.g. english DBpedia 2015-10:
 
