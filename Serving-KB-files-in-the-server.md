@@ -7,13 +7,13 @@ Server URL/name/version/[lang]/file
 
 whereas:
 
-Server URL: the static URL of server wereas the file is stored;
+- Server URL: the static URL of server wereas the file is stored;
 
-name: the name of the Knowledge Base;
+- name: the name of the Knowledge Base;
 
-version: the version of the Knowledge Base;
+- version: the version of the Knowledge Base;
 
-lang: the lang of the file in the knowledgebase (if there is one []);
+- lang: the lang of the file in the knowledgebase (if there is one []);
 
 file: the kb file.
 
